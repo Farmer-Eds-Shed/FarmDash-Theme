@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FarmDash Theme · Style Guide</title><link rel="stylesheet" href="./farmdash.css">
+<style>
+.showcase { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; }
+.showcase-section { margin-block:24px; }
+.stack { display:flex; align-items:center; flex-wrap:wrap; gap:10px; }
+.swatch { display:flex; align-items:center; gap:12px; margin-block:10px; font-size:13px; }
+.swatch > b { display:block; width:50px; height:36px; border:1px solid #0001; border-radius:8px; }
+</style></head>
+<body class="fd-app"><main class="fd-container">
+<header class="fd-header"><h1 class="fd-heading">FarmDash Design System</h1>
+<p class="fd-muted">Shared foundations for equipment companion apps · proposed v1.0.0</p></header>
+<section class="showcase-section"><h2>Colour palette</h2><div class="showcase">
+<div class="fd-card">
+<div class="swatch"><b style="background:#28794B"></b> Primary · #28794B</div>
+<div class="swatch"><b style="background:#243746"></b> Deep slate · #243746</div>
+<div class="swatch"><b style="background:#F4F7F5"></b> Background · #F4F7F5</div>
+</div><div class="fd-card">
+<div class="swatch"><b style="background:#C95757"></b> Danger · #C95757</div>
+<div class="swatch"><b style="background:#64748B"></b> Muted · #64748B</div>
+<div class="swatch"><b style="background:#FFFFFF"></b> Surface · #FFFFFF</div>
+</div></div></section>
+<section class="showcase showcase-section">
+<div class="fd-card"><h2>Buttons</h2><div class="stack">
+<button class="fd-btn fd-btn--primary">Connect</button><button class="fd-btn">Cancel</button>
+<button class="fd-btn fd-btn--danger">Delete</button><button class="fd-btn" disabled>Disabled</button></div></div>
+<div class="fd-card"><h2>Status</h2><div class="stack">
+<span class="fd-badge fd-badge--success">Connected</span>
+<span class="fd-badge fd-badge--error">Disconnected</span>
+<span class="fd-badge fd-badge--warning">Test environment</span>
+<span class="fd-badge">Idle</span></div></div>
+<div class="fd-card"><h2>Form controls</h2>
+<label class="fd-label" for="device">Device name</label>
+<input id="device" class="fd-input" placeholder="Enter device name">
+<label class="fd-label" for="mode" style="margin-top:12px">Connection</label>
+<select id="mode" class="fd-select"><option>Bluetooth (BLE)</option><option>USB Serial</option></select></div>
+<div class="fd-card"><h2>Navigation</h2><nav class="fd-tabs" aria-label="Example navigation">
+<a class="fd-tab fd-tab--active" aria-current="page" href="#navigation">Groups</a>
+<a class="fd-tab" href="#navigation">Tasks</a>
+<a class="fd-tab" href="#navigation">Settings</a></nav>
+<p class="fd-muted">Appearance only. Apps provide navigation behaviour.</p></div>
+</section>
+<section class="fd-card showcase-section"><h2>Tabular data</h2>
+<div class="fd-table-wrap"><table class="fd-table"><thead><tr><th>Device</th><th>Status</th><th>Connection</th></tr></thead>
+<tbody><tr><td>AWR reader</td><td><span class="fd-badge fd-badge--success">Connected</span></td><td>BLE</td></tr>
+<tr><td>Scale</td><td><span class="fd-badge">Idle</span></td><td>Serial</td></tr></tbody></table></div></section>
+<footer class="fd-footer">Powered by <a href="https://farmdash.ie">FarmDash.ie</a></footer>
+</main></body></html>
